@@ -1,0 +1,8 @@
+[project]
+name = "csv-toolkit"
+version = "0.1.0"
+description = "Remove duplicate CSV rows and summarize columns"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
