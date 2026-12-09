@@ -26,7 +26,7 @@ def dedupe(rows: list[list[str]]) -> list[list[str]]:
     header, data = rows[0], rows[1:]
     seen: set[tuple[str, ...]] = set()
     unique = [header]
-    for row in data[1:]:
+    for row in data:
         key = tuple(row)
         if key not in seen:
             seen.add(key)
