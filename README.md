@@ -51,4 +51,4 @@ python -m pytest
 
 ## License
 
-MIT, see [LICENSE](LICENSE).
+Proprietary. All rights reserved. See [LICENSE](LICENSE).
